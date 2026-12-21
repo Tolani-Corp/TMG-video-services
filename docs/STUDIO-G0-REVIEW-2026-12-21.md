@@ -1,0 +1,9 @@
+# Studio integration technical review · 2026-12-21
+
+Codex reviewed TMG revision a28794b951a341e67a68414f72ce066f3d6708f4 for continued internal development. This is an engineering review of the G0 context only. It records no human approval, release decision, claim approval or grant. The next technical review is due in 30 days. No expired commercial evidence was renewed.
+
+- Compared the local entity, repository, classification, public status and commercial authority with Tolani-Corp/TolaniCorp-HQ config/portfolio-commercial-registry.json (blob 8c35a15220cd95f8a3629116fcbc02cdcda9864d) and docs/PUBLIC_CONTENT_GOVERNANCE.md (blob ffadefaaa7440cadbd6094383240859cd64cc070). G0 remains the correct classification for internal evaluation.
+- The audience remains internal product teams. Product Operations owns the internal prototype review and its GitHub handoff. There is no public conversion route, price, approved acquisition claim or public domain. The development panel can prepare private review records only.
+- Confirmed the local policy binding disallows external publication and commercialization. Retrieval policy defaults to denial. UI bootstrap retains G0 and disallows commercial use and backend submission. Default Worker flags disable public API, MCP, ingestion, external provider egress, image processing and internal access. No production configuration changed.
+- Cloudflare validation build 0e4cf4f5-b7d6-4582-8ab9-7ef3f0e3c397 completed Worker type generation, type checking, 144 tests and fixture verification. The previous review expired on 2026-11-20. The unchanged governance checks must run again with this review.
+- No evidence from hosted MangoSounds workloads, private customer assets, live model calls or distribution is claimed. Promotion requires a separate review by the applicable authorities.
