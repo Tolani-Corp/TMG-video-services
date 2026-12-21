@@ -1,3 +1,5 @@
+import { handleStudio } from "./studio-api";
+import { studioPath } from "./studio-contract";
 import { EnterpriseWorkloadAuthError, verifyEnterpriseWorkloadRequest } from "./enterprise-workload-auth";
 import { handleMcp } from "./mcp";
 import { handleProductionApi } from "./production-api";
@@ -141,6 +143,8 @@ export default {
         requestId,
       });
     }
+
+    if (url.pathname === studioPath) return handleStudio(request, env);
 
     if (request.method === "GET" && url.pathname === "/internal/access/probe") {
       const auth = await requireInternalWorkload(request, env, "tolani.service.discover");
