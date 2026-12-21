@@ -63,6 +63,7 @@
   },
   "contentOwner": "TMG Video Services",
   "evidenceOwner": "TMG Video Services Governance Operations",
-  "reviewedAt": "2026-08-20T20:00:00Z",
-  "reviewExpiresAt": "2026-11-20T20:00:00Z"
+  "technicalReview": "docs/STUDIO-G0-REVIEW-2026-12-21.md",
+  "reviewedAt": "2026-12-21T19:38:58Z",
+  "reviewExpiresAt": "2027-01-20T19:38:58Z"
 }
